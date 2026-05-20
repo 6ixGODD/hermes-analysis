@@ -1,4 +1,4 @@
-# OpenClaw 源码分析
+# Hermes Agent 源码分析
 
 这是一个面向 Hermes Agent 源码阅读、架构理解和后续审计的中文文档仓库。文档站点使用 MkDocs 构建，发布内容位于 `docs/`。
 
